@@ -1,0 +1,22 @@
+{
+  "name": "basanos",
+  "description": "Confira a estatística antes de ela virar argumento, saiba o quanto ela se sustenta e saia com a frase que dá para dizer na reunião.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "homepage": "https://github.com/diegodcisaac/basanos",
+  "repository": "https://github.com/diegodcisaac/basanos",
+  "license": "MIT",
+  "keywords": [
+    "evidencia",
+    "checagem-de-fatos",
+    "estatisticas",
+    "marketing",
+    "estrategia",
+    "pesquisa",
+    "fact-check",
+    "evidence-grading"
+  ]
+}
