@@ -14,7 +14,7 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Básanos: grau de evidência

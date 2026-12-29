@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Confira a estatística antes de ela virar argumento, saiba o quanto ela se sustenta e saia com a frase que dá para dizer na reunião.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "basanos",
       "source": "./",
       "description": "Confira a estatística antes de ela virar argumento, saiba o quanto ela se sustenta e saia com a frase que dá para dizer na reunião.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Diego Isaac"
       },
