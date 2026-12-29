@@ -14,16 +14,16 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Básanos: grau de evidência
 
-Alguém vai repetir esta frase numa reunião. Descubra o que foi medido de verdade, dê a nota e devolva uma frase que a pessoa possa falar sem medo da pergunta "de onde saiu isso?".
+Alguém vai repetir esta frase em uma reunião. Identifique o que foi medido, atribua o grau e devolva uma frase que resista à pergunta "de onde saiu isso?".
 
-Quem pediu está com o slide aberto. O começo da resposta resolve sozinho: a nota, a frase e o rodapé. Abaixo vem o que ajuda a defender a frase, e só isso.
+Quem pediu está com o slide aberto. O início da resposta deve ser suficiente: a nota, a frase e o rodapé. Abaixo entra apenas o que ajuda a defender a frase.
 
-O trabalho não é derrubar. Frase verdadeira merece um "pode usar" tão claro quanto o "não use" da falsa. E quase toda frase ruim nasceu de um dado que serve para alguma coisa.
+O objetivo é classificar com precisão. Uma frase verdadeira merece um "pode usar" tão claro quanto o "não use" da falsa. Quase toda frase ruim parte de um dado que tem algum uso legítimo.
 
 ## Os seis graus
 
@@ -64,7 +64,7 @@ Se houver muitas, comece pelas que sustentam a decisão e diga quais ficaram sem
 
 Quem publicou quase nunca é quem mediu. Siga a trilha, de citação em citação, até o documento que tem amostra e método. `references/onde-achar.md` diz onde cada tipo de dado mora, no Brasil e fora.
 
-- **Abra o documento.** Número visto só no resumo da busca, ou em notícia que cita o estudo, não foi conferido. O que você lembra serve para escolher a busca, e nunca como fonte.
+- **Abra o documento.** Número visto só no resumo da busca, ou em notícia que cita o estudo, não foi conferido. O que você lembra serve para orientar a busca, e nunca como fonte.
 - **Dez páginas com o mesmo número costumam ser uma fonte só.** Mesma redação ou mesmo arredondamento indicam cópia.
 - **Procure se mais alguém mediu a mesma coisa.** Dois medidores sérios com números diferentes quase sempre contam coisas diferentes. Descubra qual combina com a frase.
 - **Se a pesquisa se repete, procure a edição mais nova.** O número antigo pode ter mudado, e a pessoa quer falar no presente.
@@ -77,7 +77,7 @@ Anote quem mediu, quantos, quem são, onde, quando, como e quem pagou. Depois fa
 
 Nome famoso não aumenta a nota. Universidade, consultoria grande e revista respeitada também publicam estimativa, opinião e pesquisa com cliente. O que vale é a medida.
 
-### 4. Achar a palavra que mudou no caminho
+### 4. Identificar o que mudou entre o estudo e a frase
 
 | Virou | Era |
 | --- | --- |

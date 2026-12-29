@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.1.2
+
+- Revisão de linguagem na documentação e nas instruções da skill. O método e os critérios não mudaram. Os testes descritos em [TESTES.md](TESTES.md) são da versão anterior e não foram refeitos.
+
 ## 0.1.1
 
 Reabrimos as fontes citadas e comparamos cada frase com o texto original. Nenhum grau mudou.

@@ -1,7 +1,7 @@
 {
   "name": "basanos",
-  "description": "Confira a estatística antes de ela virar argumento, saiba o quanto ela se sustenta e saia com a frase que dá para dizer na reunião.",
-  "version": "0.1.1",
+  "description": "Verifique a origem e a solidez de uma estatística antes de usá-la como argumento e receba a formulação que a evidência sustenta.",
+  "version": "0.1.2",
   "author": {
     "name": "Diego Isaac",
     "url": "https://github.com/diegodcisaac"

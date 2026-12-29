@@ -1,4 +1,4 @@
-# Onde mora cada tipo de dado
+# Fontes por tipo de dado
 
 Vá direto ao lugar que mede. O buscador geral traz quem repete.
 
@@ -25,7 +25,7 @@ Setor sem medidor público costuma depender de associação de empresas. Leia co
 - **Efeito de propaganda e crescimento de marca:** *Journal of Marketing Research*, *Marketing Science*, *Journal of Advertising Research*, instituto Ehrenberg-Bass.
 - **Casos de eficácia:** IPA e Effie. São casos inscritos em prêmio, ou seja, só os que deram certo.
 - **Efeitos de psicologia:** procure a replicação antes do original. Many Labs, OSF e relatórios registrados.
-- **Plataformas:** a central de ajuda e o balanço da própria empresa. Post de agência sobre algoritmo é palpite até prova contrária.
+- **Plataformas:** a central de ajuda e o balanço da própria empresa. Trate posts de agência sobre algoritmo como opinião até prova em contrário.
 
 ## Como seguir a trilha
 

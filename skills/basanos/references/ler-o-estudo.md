@@ -57,5 +57,5 @@ Leia só a parte que corresponde ao que você achou.
 
 ## Livro, palestra e citação
 
-- Frase de gente famosa quase sempre muda no caminho. Ache o vídeo, a página ou a transcrição.
+- Frases de pessoas famosas quase sempre são alteradas na repetição. Localize o vídeo, a página ou a transcrição.
 - Se o autor do estudo já disse que a frase popular está errada, isso pesa muito. Procure "[autor] misinterpretation" ou "[autor] mito".
