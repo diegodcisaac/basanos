@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Básanos e a frase: A IA confere a estatística, dá uma nota e devolve a frase que dá para dizer. À direita, a ursa Chocolat esfrega uma moeda de ouro em uma pedra preta, e fica um traço dourado">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Básanos e a frase: A IA verifica a estatística, atribui um grau e entrega a formulação que a evidência sustenta. À direita, a ursa Chocolat esfrega uma moeda de ouro em uma pedra preta, e fica um traço dourado">
 </picture>
 
 # Básanos: grau de evidência
